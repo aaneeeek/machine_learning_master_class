@@ -1,0 +1,4 @@
+virtualenv/
+.env
+data_folders/
+pycache/
